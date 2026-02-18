@@ -1,0 +1,61 @@
+services:
+  db:
+    build:
+      context: ./db
+      dockerfile: Dockerfile
+    image: mais-db:latest
+    environment:
+      POSTGRES_DB: UIS
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: bemi1
+    volumes:
+      - db-data:/var/lib/postgresql/data
+    ports:
+      - "5432:5432"
+    networks:
+      - mais-net
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U postgres"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+
+  backend:
+    build:
+      context: ./Backend/mais
+      dockerfile: Dockerfile
+    image: mais-backend:latest
+    depends_on:
+      db:
+        condition: service_started
+    environment:
+      SPRING_DATASOURCE_HOST: db
+      SPRING_DATASOURCE_PORT: 5432
+      SPRING_DATASOURCE_DB: UIS
+      SPRING_DATASOURCE_USERNAME: postgres
+      SPRING_DATASOURCE_PASSWORD: bemi1
+    ports:
+      - "8080:8080"
+    networks:
+      - mais-net
+    # Wait for the DB port to be available before starting the JVM to avoid startup race
+    command: sh -c "until nc -z db 5432; do echo 'waiting for db...'; sleep 1; done; java $JAVA_OPTS -jar /app/app.jar"
+
+  frontend:
+    build:
+      context: ./Frontend/my-react-app
+      dockerfile: Dockerfile.dev
+    image: mais-frontend:latest
+    depends_on:
+      - backend
+    ports:
+      - "5173:5173"
+    networks:
+      - mais-net
+
+volumes:
+  db-data:
+
+networks:
+  mais-net:
+    driver: bridge

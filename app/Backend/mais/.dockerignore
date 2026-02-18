@@ -1,0 +1,21 @@
+# Ignore build output and IDE files
+target/
+.git/
+.gitignore
+.vscode/
+.idea/
+*.iml
+
+# node artifacts (in case monorepo)
+node_modules/
+**/node_modules/
+
+# OS files
+.DS_Store
+
+# logs and temp
+*.log
+*.tmp
+
+# Local env files
+.env

@@ -1,0 +1,236 @@
+/* === OVERLAY === */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(15, 23, 42, 0.55);
+  backdrop-filter: blur(4px);
+  animation: fadeIn 0.25s ease;
+  z-index: 100;
+}
+
+/* === MODAL WRAPPER === */
+.modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: linear-gradient(to bottom right, #ffffff, #f9fafc);
+  border-radius: 16px;
+  padding: 1.8rem;
+  width: 440px;
+  max-width: 90vw;
+  max-height: 80vh;
+  display: flex;
+  flex-direction: column;
+  box-shadow:
+    0 12px 32px rgba(0, 0, 0, 0.15),
+    0 0 0 1px rgba(226, 232, 240, 0.8);
+  animation: scaleIn 0.25s ease;
+  z-index: 110;
+  overflow: hidden;
+}
+
+/* === HEADER === */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+}
+
+.header h3 {
+  color: #0f172a;
+  font-weight: 700;
+  font-size: 1.25rem;
+  letter-spacing: -0.3px;
+  margin: 0;
+}
+
+.closeBtn {
+  background: #f8fafc;
+  border: 1.5px solid #e2e8f0;
+  border-radius: 10px;
+  width: 38px;
+  height: 38px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #0f172a;
+  font-size: 1.2rem;
+  transition: all 0.2s ease;
+}
+
+.closeBtn:hover {
+  background: #e2e8f0;
+  transform: scale(1.05);
+}
+
+/* === SEARCH BAR === */
+.search {
+  display: block;
+  width: 100%;
+  box-sizing: border-box;
+  margin-bottom: 1rem;
+  padding: 0.75rem 1rem;
+  border-radius: 12px;
+  border: 1.6px solid #cbd5e1;
+  background: #ffffff;
+  color: #0f172a;
+  font-size: 1rem;
+  box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.03);
+  transition: all 0.2s ease;
+}
+
+.search::placeholder {
+  color: #64748b;
+}
+
+.search:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.18);
+  background: #ffffff;
+}
+
+/* === SCROLL AREA === */
+.scroll {
+  flex: 1;
+  overflow: hidden;
+  border-radius: 12px;
+  border: 1.5px solid #e2e8f0;
+  background: #f8fafc;
+  position: relative;
+}
+
+.viewport {
+  height: 280px;
+  overflow-y: auto;
+  padding: 0.5rem 0.75rem 0.5rem 0.75rem;
+  box-sizing: border-box;
+}
+
+/* === SCROLLBAR STYLING === */
+.scrollbar {
+  width: 8px;
+  background: rgba(0, 0, 0, 0.04);
+  transition: background 0.25s ease;
+}
+
+.scrollbar:hover {
+  background: rgba(0, 0, 0, 0.08);
+}
+
+.thumb {
+  background: rgba(37, 99, 235, 0.45);
+  border-radius: 8px;
+  transition: background 0.25s ease;
+}
+
+.thumb:hover {
+  background: rgba(37, 99, 235, 0.65);
+}
+
+.scrollCorner {
+  background: rgba(0, 0, 0, 0.05);
+}
+
+/* === ITEM LIST === */
+.list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.item {
+  background: #f9fafb;
+  padding: 0.9rem 1rem;
+  border-radius: 10px;
+  border: 1.5px solid #e2e8f0;
+  margin-bottom: 0.6rem;
+  cursor: pointer;
+  color: #0f172a;
+  font-size: 0.98rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  transition: all 0.25s ease;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.02);
+}
+
+.item:hover {
+  background: #eff6ff;
+  border-color: #3b82f6;
+  box-shadow: 0 2px 6px rgba(37, 99, 235, 0.08);
+}
+
+.selected {
+  background: #2563eb;
+  color: #fff;
+  border-color: #1d4ed8;
+  box-shadow: 0 3px 8px rgba(37, 99, 235, 0.25);
+}
+
+/* === CONFIRM BUTTON === */
+.confirmBtn {
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 0.9rem 1rem;
+  margin-top: 1.2rem;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: 0.25s ease;
+  box-shadow: 0 4px 14px rgba(37, 99, 235, 0.25);
+  width: 100%;
+}
+
+.confirmBtn:hover {
+  background: #1e40af;
+  box-shadow: 0 6px 18px rgba(37, 99, 235, 0.35);
+}
+
+/* === ANIMATIONS === */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: translate(-50%, -50%) scale(0.94);
+  }
+  to {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1);
+  }
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 520px) {
+  .modal {
+    width: 90vw;
+    padding: 1.2rem;
+  }
+
+  .viewport {
+    height: 220px;
+  }
+
+  .search {
+    font-size: 0.9rem;
+  }
+
+  .item {
+    font-size: 0.9rem;
+    padding: 0.8rem 0.9rem;
+  }
+}

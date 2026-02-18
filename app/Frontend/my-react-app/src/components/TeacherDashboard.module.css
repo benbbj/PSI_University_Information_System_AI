@@ -1,0 +1,247 @@
+.container {
+  padding: 2rem;
+  margin: 100px auto;
+  max-width: 1200px;
+  background: #f5f5f7;
+  border: 3px solid #222;
+  border-radius: 50px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.2);
+  animation: fadeIn 0.8s ease;
+}
+
+h2 {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0 0 8px 0;
+  color: #1e3a8a;
+}
+
+.courseList {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.2rem;
+}
+
+.courseCard {
+  background: #222831;
+  color: #f8f9fa;
+  border: 2px solid #444;
+  border-radius: 20px;
+  padding: 1.2rem;
+  width: 260px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-align: center;
+}
+
+.courseCard:hover {
+  transform: scale(1.05);
+  border-color: #00b4d8;
+}
+
+.courseCard.active {
+  background: #00b4d8;
+  border-color: #0077b6;
+  color: #fff;
+}
+
+.courseTitle {
+  color: #f8f9fa;
+}
+
+.selectedTitle {
+  color: #111;
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+
+.detailsSection {
+  margin-top: 2rem;
+  background: #ffffff;
+  border: 2px solid #007bff;
+  border-radius: 30px;
+  padding: 1.5rem;
+  animation: slideUp 0.6s ease;
+}
+
+.detailsSection p {
+  color: #222;
+  font-size: 1rem;
+  margin: 0.5rem 0;
+  line-height: 1.6;
+}
+
+.detailsSection p strong {
+  color: #111;
+  font-weight: 600;
+}
+
+.actionBar {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 1rem;
+}
+
+.editBtn,
+.submitBtn {
+  padding: 0.7rem 1.3rem;
+  font-weight: 600;
+  border-radius: 12px;
+  border: none;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.editBtn {
+  background: #007bff;
+}
+
+.editBtn:hover {
+  background: #005ecb;
+}
+
+.submitBtn {
+  background: #28a745;
+}
+
+.submitBtn:hover {
+  background: #1f7a36;
+}
+
+.table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+th,
+td {
+  padding: 10px 12px;
+  border: 1px solid #ccc;
+  text-align: center;
+  color: #222;
+  background-color: #fafafa;
+}
+
+th {
+  background-color: #e9ecef;
+  font-weight: 700;
+}
+
+.input {
+  width: 70px;
+  padding: 5px;
+  text-align: center;
+  border-radius: 8px;
+  border: 1px solid #888;
+}
+
+.input:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+/* Points input styling */
+.pointsInput {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+}
+
+.gradeInput {
+  width: 60px;
+  padding: 6px 8px;
+  text-align: center;
+  border-radius: 8px;
+  border: 2px solid #888;
+  font-size: 1rem;
+  font-weight: 600;
+}
+
+.gradeInput:focus {
+  border-color: #007bff;
+  outline: none;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.3);
+}
+
+.calculatedGrade {
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: #007bff;
+  min-width: 30px;
+}
+
+.gradeDisplay {
+  font-size: 1rem;
+}
+
+.finalGrade {
+  font-weight: 700;
+  color: #28a745;
+}
+
+.dateInfo {
+  margin-top: 4px;
+  color: #666;
+}
+
+.smallEditBtn,
+.smallSubmitBtn {
+  padding: 4px 8px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  cursor: pointer;
+  border: none;
+  transition: 0.2s;
+}
+
+.smallEditBtn {
+  background: #ffb703;
+  color: #111;
+}
+
+.smallEditBtn:hover {
+  background: #ff9500;
+}
+
+.smallSubmitBtn {
+  background: #28a745;
+  color: white;
+}
+
+.smallSubmitBtn:hover {
+  background: #1e7a33;
+}
+
+.confirmation {
+  background: #d4edda;
+  color: #155724;
+  border: 1px solid #28a745;
+  border-radius: 10px;
+  padding: 10px;
+  text-align: center;
+  margin-bottom: 15px;
+  font-weight: 500;
+  animation: fadeIn 0.5s ease;
+}
+
+/* Animácie */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes slideUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Responsivita */
+@media (max-width: 768px) {
+  .courseCard { width: 90%; }
+  .table { font-size: 0.9rem; }
+}

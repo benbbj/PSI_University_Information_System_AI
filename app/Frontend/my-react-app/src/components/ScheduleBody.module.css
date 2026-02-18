@@ -1,0 +1,199 @@
+.container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 2rem;
+  font-family: "Inter", sans-serif;
+  color: #0b1f3a;
+  background: transparent;
+  border-radius: 0;
+  border: none;
+  box-shadow: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  /* Allow the content to flow naturally; remove forced horizontal scroll */
+  overflow: visible;
+}
+
+h2 {
+  text-align: center;
+  font-size: clamp(1.4rem, 2.2vw, 1.8rem);
+  font-weight: 700;
+  color: #ffffff; /* ensure heading is visible against blue header */
+  margin-bottom: 1.5rem;
+}
+
+.scheduleGrid {
+  display: grid;
+  grid-auto-rows: minmax(80px, auto);
+  background: #f9fafc;
+  border-radius: 16px;
+  padding: 1rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  border: 1px solid rgba(59,130,246,0.15);
+  width: 100%;
+  overflow: visible;
+}
+
+/* === Rows === */
+.row {
+  display: grid;
+  /* fixed first column for day label, then 7 flexible columns that shrink as needed */
+  grid-template-columns: 120px repeat(7, minmax(90px, 1fr));
+  gap: 6px;
+  border-bottom: 1px solid #d1d5db;
+  text-align: center;
+  width: 100%;
+  align-items: stretch;
+}
+
+.headerRow {
+  font-weight: 600;
+  color: #fff;
+  background: linear-gradient(135deg, #3b82f6, #2563eb);
+  border-bottom: 2px solid #1e40af;
+}
+
+/* === Cells === */
+.dayCell {
+  padding: 0.8rem 0.5rem;
+  font-weight: 600;
+  background: #f3f4f6;
+  border-right: 1px solid #d1d5db;
+  color: #0b1f3a;
+}
+
+.timeCell {
+  padding: 0.5rem;
+  font-size: 0.85rem;
+  border-right: 1px solid #d1d5db;
+  background: #e2e8f0;
+  color: #0b1f3a;
+  white-space: nowrap;
+}
+
+.slotCell {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.3rem;
+  box-sizing: border-box;
+  min-height: 80px;
+  border-right: 1px solid #d1d5db;
+  border-bottom: 1px solid #d1d5db;
+}
+
+/* === Class Cards === */
+.classCard {
+  position: relative;
+  width: 100%;
+  background: linear-gradient(180deg, #eef2ff 0%, #e6eefc 100%);
+  border-left: 4px solid #1e3a8a;
+  border-radius: 12px;
+  padding: 0.6rem 0.8rem;
+  font-size: 0.85rem;
+  color: #0b1f3a;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  cursor: pointer;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.classCard:hover {
+  transform: scale(1.04);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
+
+/* When a class card is marked aria-disabled, reduce interactivity visuals */
+.classCard[aria-disabled="true"], .classCard[aria-disabled="true"]:hover {
+  transform: none;
+  box-shadow: none;
+  background: linear-gradient(180deg, #f3f4f6 0%, #f8fafc 100%);
+  border-left-color: #9ca3af;
+  color: #6b7280;
+}
+
+.readOnlyBanner {
+  width: 100%;
+  margin-top: 12px;
+  padding: 0.6rem 0.8rem;
+  border-radius: 10px;
+  background: rgba(59,130,246,0.08);
+  color: #1e293b;
+  font-weight: 600;
+  text-align: center;
+  border: 1px solid rgba(59,130,246,0.12);
+}
+
+/* === Tooltip === */
+.tooltipFixed {
+  position: fixed;
+  z-index: 9999;
+  background: #ffffff;
+  padding: 1rem 1.2rem;
+  border-radius: 14px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.25);
+  color: #0b1f3a;
+  font-size: 0.9rem;
+  max-width: 280px;
+  text-align: left;
+  animation: fadeIn 0.2s ease-out;
+  border-left: 6px solid #1e3a8a;
+}
+
+.tooltipTitle {
+  font-weight: 700;
+  font-size: 1rem;
+  margin-bottom: 0.4rem;
+  color: #111827;
+}
+
+/* Explicit heading class to ensure visibility against dark/blue backgrounds */
+.headingWhite {
+  color: #ffffff !important;
+  text-shadow: 0 1px 0 rgba(0,0,0,0.45);
+}
+
+/* === Animations === */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* === Responsive === */
+@media (max-width: 1024px) {
+  .row {
+    grid-template-columns: 100px repeat(6, minmax(80px, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding: 1rem;
+  }
+  .scheduleGrid {
+    padding: 0.6rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .container {
+    padding: 1rem 0.5rem;
+  }
+  .scheduleGrid {
+    padding: 0.5rem;
+  }
+  .row {
+    grid-template-columns: 70px repeat(3, minmax(70px, 1fr));
+  }
+  .slotCell {
+    min-height: 70px;
+  }
+}

@@ -1,0 +1,166 @@
+.container {
+  margin-top: 100px;
+  padding: 2rem;
+  border-radius: 25px;
+  border: 3px solid #1a1a1a;
+  background: #fdfdfd;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  animation: fadeIn 0.6s ease-in-out;
+}
+
+.buttonRow {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.viewTermsButton {
+  padding: 8px 14px;
+  background-color: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: 500;
+}
+
+.viewTermsButton:hover {
+  background-color: #1e3a8a;
+}
+
+.heading {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0 0 8px 0;
+  color: #1e3a8a;
+}
+
+.scheduleHeading {
+  text-align: left;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin: 0 0 12px 0;
+  /* dark color only for the schedule heading */
+  color: #0b2545; /* dark blue/near-black */
+}
+
+.addTermButton {
+  margin-top: 10px;
+  padding: 8px 14px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+  font-weight: 500;
+}
+
+.addTermButton:hover {
+  background-color: #0056b3;
+}
+
+
+.subjectList {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.5rem;
+  margin-bottom: 3rem;
+}
+
+.subjectCard {
+  background: linear-gradient(180deg, #ffffff 0%, #f3f6fd 100%);
+  color: #1a1a1a;
+  border: 2px solid #2563eb;
+  border-radius: 20px;
+  width: 310px;
+  padding: 1.3rem 1.5rem;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.1);
+}
+
+.subjectCard:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(37, 99, 235, 0.3);
+}
+
+.subjectHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.6rem;
+}
+
+.subjectHeader h3 {
+  font-size: 1.15rem;
+  color: #1e3a8a;
+  margin: 0;
+}
+
+.code {
+  background: #2563eb;
+  color: white;
+  padding: 0.3rem 0.6rem;
+  border-radius: 8px;
+  font-size: 0.85rem;
+}
+
+.desc {
+  font-size: 0.95rem;
+  color: #333;
+  margin-bottom: 0.8rem;
+  line-height: 1.45;
+}
+
+.info p {
+  font-size: 0.9rem;
+  margin: 0.3rem 0;
+  color: #111;
+}
+
+.scheduleContainer {
+  margin-top: 2rem;
+  background: #ffffff;
+  border: 2px solid #2563eb;
+  border-radius: 25px;
+  padding: 1.5rem;
+  animation: fadeUp 0.6s ease;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(25px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .subjectCard {
+    width: 100%;
+  }
+
+  .heading {
+    font-size: 1.6rem;
+  }
+}

@@ -1,0 +1,289 @@
+.homeContainer {
+  max-width: 1200px;
+  margin: 60px auto;
+  padding: 24px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #1e3a8a;
+  animation: fadeUp 0.8s ease-out;
+}
+
+/* --- WELCOME BANNER --- */
+.welcomeBanner {
+  text-align: center;
+  margin-bottom: 70px;
+  position: relative;
+  padding: 60px 20px;
+  background: linear-gradient(135deg, rgba(30,58,138,0.95), rgba(37,99,235,0.85));
+  border-radius: 24px;
+  box-shadow: 0 0 40px rgba(59,130,246,0.4);
+  overflow: hidden;
+  backdrop-filter: blur(8px);
+}
+
+.welcomeBanner::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(circle at center, rgba(255,255,255,0.15), transparent 70%);
+  animation: pulseGlow 3s infinite ease-in-out;
+}
+
+.welcomeBanner h1 {
+  font-size: 3rem;
+  font-weight: 900;
+  color: #ffffff;
+  margin-bottom: 16px;
+  text-shadow: 0 0 25px rgba(255,255,255,0.6);
+  position: relative;
+  z-index: 2;
+  letter-spacing: 1px;
+}
+
+.subText {
+  font-size: 1.2rem;
+  color: #dbeafe;
+  opacity: 0.9;
+  position: relative;
+  z-index: 2;
+  font-weight: 500;
+}
+
+@keyframes pulseGlow {
+  0%, 100% { opacity: 0.6; transform: scale(1); }
+  50% { opacity: 1; transform: scale(1.03); }
+}
+
+/* --- MAIN GRID --- */
+.sectionsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+  align-items: start;
+}
+
+@media (max-width: 900px) {
+  .sectionsGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* --- CARD STYLE --- */
+.cardSection {
+  background: linear-gradient(135deg, #ffffff, #f0f4ff);
+  border-radius: 20px;
+  padding: 24px 28px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.2);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.cardSection:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 20px 40px rgba(0,0,0,0.3);
+}
+
+.cardSection h2 {
+  color: #1e3a8a;
+  margin-bottom: 20px;
+  position: relative;
+}
+
+.cardSection h2::after {
+  content: '';
+  display: block;
+  width: 60px;
+  height: 4px;
+  background: #3b82f6;
+  border-radius: 4px;
+  margin-top: 6px;
+}
+
+/* --- NEXT CLASS DETAILS --- */
+.classDetails p {
+  margin: 8px 0;
+  font-size: 0.95rem;
+  color: #475569;
+  line-height: 1.6;
+}
+
+.classDetails strong {
+  color: #1e3a8a;
+  font-weight: 600;
+}
+
+/* --- TERMS LIST --- */
+.termList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.termItem {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 0;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.termItem strong {
+  color: #1e3a8a;
+  display: block;
+}
+
+.termType {
+  display: block;
+  font-size: 0.85rem;
+  color: #475569;
+  opacity: 0.9;
+}
+
+.termDate {
+  font-size: 0.9rem;
+  color: #2563eb;
+  font-weight: 600;
+}
+
+/* --- UPDATES SECTION --- */
+.updatesList {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  max-height: 400px;
+  overflow-y: auto;
+  padding-right: 8px;
+}
+
+.updatesList::-webkit-scrollbar {
+  width: 6px;
+}
+
+.updatesList::-webkit-scrollbar-track {
+  background: #f1f5f9;
+  border-radius: 10px;
+}
+
+.updatesList::-webkit-scrollbar-thumb {
+  background: #94a3b8;
+  border-radius: 10px;
+}
+
+.updatesList::-webkit-scrollbar-thumb:hover {
+  background: #64748b;
+}
+
+.updateCard {
+  background: #f8fafc;
+  padding: 12px 16px;
+  border-radius: 12px;
+  border-left: 5px solid #3b82f6;
+  transition: background 0.2s ease;
+}
+
+.updateCard:hover {
+  background: #eef2ff;
+}
+
+.updateCard h3 {
+  margin: 0 0 6px 0;
+  color: #1e3a8a;
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.updateCard p {
+  margin: 0;
+  color: #475569;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.updateDate {
+  font-size: 0.85rem;
+  color: #6b7280;
+  display: block;
+  margin-bottom: 8px;
+  font-style: italic;
+}
+
+/* --- ACTUALITIES SECTION --- */
+.actualityCard {
+  background: #f8fafc;
+  padding: 14px 18px;
+  border-radius: 12px;
+  border-left: 5px solid #10b981;
+  transition: background 0.2s ease;
+}
+
+.actualityCard h3 {
+  margin: 0 0 6px 0;
+  color: #1e3a8a;
+  font-size: 1.05rem;
+  font-weight: 600;
+}
+
+.actualityCard p {
+  margin: 0;
+  color: #475569;
+  font-size: 0.9rem;
+  line-height: 1.5;
+}
+
+.actualityCard:hover {
+  background: #f0fdf4;
+}
+
+/* --- SPECIFIC CARD COLORS --- */
+.classCard {
+  border-top: 4px solid #3b82f6;
+}
+
+.termCard {
+  border-top: 4px solid #8b5cf6;
+}
+
+.updatesCard {
+  border-top: 4px solid #f59e0b;
+}
+
+.actualitiesCard {
+  border-top: 4px solid #10b981;
+}
+
+/* --- ANIMATIONS --- */
+@keyframes fadeUp {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* --- RESPONSIVE --- */
+@media (max-width: 1024px) {
+  .sectionsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .welcomeBanner h1 {
+    font-size: 2.4rem;
+  }
+
+  .subText {
+    font-size: 1rem;
+  }
+}
+
+@media (max-width: 600px) {
+  .homeContainer {
+    padding: 16px;
+  }
+
+  .cardSection {
+    padding: 20px;
+  }
+
+  .welcomeBanner {
+    padding: 40px 16px;
+  }
+
+  .welcomeBanner h1 {
+    font-size: 2rem;
+  }
+}

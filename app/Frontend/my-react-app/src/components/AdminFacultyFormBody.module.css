@@ -1,0 +1,153 @@
+.container {
+  background: #fff;
+  padding: 2rem;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+  max-width: 900px;
+  margin: 2rem auto;
+  color: #111;
+  font-family: 'Inter', sans-serif;
+}
+
+.heading {
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+.section {
+  background: #f9fbff;
+  border-radius: 12px;
+  padding: 1rem 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.05);
+}
+
+.section h3 {
+  margin-bottom: 0.8rem;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-top: 0.8rem;
+}
+
+input, textarea, select {
+  width: 100%;
+  padding: 0.6rem 0.8rem;
+  margin-top: 0.3rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+.addButton {
+  background: #0077ff;
+  color: white;
+  padding: 0.5rem 1.2rem;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.25s;
+  margin-bottom: 0.8rem;
+}
+.addButton:hover { background: #005bcc; }
+
+.assignedList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.assignedList li {
+  background: #fff;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 0.4rem 0.8rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 0.4rem;
+}
+.assignedList li button {
+  background: none;
+  border: none;
+  color: #d33;
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.saveButton {
+  background: #00b37e;
+  color: #fff;
+  font-weight: 600;
+  padding: 0.8rem 2rem;
+  border: none;
+  border-radius: 10px;
+  margin: 2rem auto 0;
+  cursor: pointer;
+  transition: 0.3s;
+  display: block;
+}
+.saveButton:hover { background: #029b6d; }
+
+.modalOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0,0,0,0.35);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+.modal {
+  background: white;
+  border-radius: 16px;
+  padding: 1.5rem;
+  width: 640px;
+  max-height: 80vh;
+  overflow-y: auto;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.25);
+}
+
+.modal h3 {
+  margin-bottom: 1rem;
+}
+
+.modal input {
+  width: 100%;
+  margin-bottom: 1rem;
+}
+
+.modalList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.modalRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f3f8ff;
+  border-radius: 8px;
+  padding: 0.5rem 0.75rem;
+  cursor: pointer;
+  transition: 0.2s;
+}
+.modalRow:hover { background: #e3f0ff; }
+
+.closeModal {
+  background: #ff5555;
+  color: #fff;
+  border: none;
+  padding: 0.6rem 1rem;
+  border-radius: 8px;
+  cursor: pointer;
+  float: right;
+}
+
+@media (max-width: 800px) {
+  .modal { width: 92%; }
+}

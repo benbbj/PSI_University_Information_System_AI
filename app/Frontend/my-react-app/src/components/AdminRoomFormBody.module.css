@@ -1,0 +1,302 @@
+.container {
+  background: #ffffff;
+  padding: 2.2rem 2.4rem;
+  border-radius: 16px;
+  max-width: 1100px;
+  margin: 1.6rem auto;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.06);
+  color: #0f172a;
+  font-family: "Inter", sans-serif;
+}
+
+/* ---------- HEADER ---------- */
+.heading {
+  font-size: 2rem;
+  font-weight: 800;
+  color: #0f172a;
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-bottom: 0.4rem;
+  line-height: 1.3;
+}
+
+.icon {
+  color: #2563eb;
+  font-size: 1.8rem;
+}
+
+.subheading {
+  font-size: 1rem;
+  color: #475569;
+  margin-bottom: 2.4rem;
+}
+
+/* ---------- FORM ---------- */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.form label {
+  font-weight: 600;
+  color: #1e293b;
+  margin-bottom: 0.3rem;
+  display: block;
+}
+
+.form input {
+  padding: 0.75rem 0.9rem;
+  border-radius: 10px;
+  border: 1.5px solid #cbd5e1;
+  font-size: 0.98rem;
+  color: #0f172a;
+  background: #f8fafc;
+  transition: all 0.22s ease;
+  width: 100%;
+}
+
+.form select {
+  padding: 0.75rem 0.9rem;
+  border-radius: 10px;
+  border: 1.5px solid #cbd5e1;
+  font-size: 0.98rem;
+  color: #0f172a;
+  background: #f8fafc;
+  transition: all 0.22s ease;
+  width: 100%;
+}
+
+.form input:focus {
+  outline: none;
+  border-color: #2563eb;
+  background: #ffffff;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.15);
+}
+
+/* ---------- RADIO GROUP ---------- */
+.radioGroup {
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 3rem;
+  margin-top: 0.4rem;
+}
+
+.radioOption {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 500;
+  cursor: pointer;
+  user-select: none;
+}
+
+.radioOption input {
+  accent-color: #2563eb;
+  width: 18px;
+  height: 18px;
+}
+
+.statusIcon {
+  width: 18px;
+  height: 18px;
+}
+
+.free {
+  color: #16a34a;
+}
+
+.busy {
+  color: #dc2626;
+}
+
+/* ---------- ACTION BUTTONS ---------- */
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 1rem;
+  margin-top: 2rem;
+}
+
+.saveBtn,
+.cancelBtn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.75rem 1.4rem;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  font-weight: 600;
+  transition: all 0.25s ease;
+  font-size: 0.95rem;
+}
+
+.saveBtn {
+  background: #2563eb;
+  color: #fff;
+  box-shadow: 0 3px 8px rgba(37, 99, 235, 0.25);
+}
+
+.saveBtn:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 10px rgba(37, 99, 235, 0.35);
+}
+
+.cancelBtn {
+  background: #f8fafc;
+  color: #1e293b;
+  border: 1.5px solid #cbd5e1;
+}
+
+.cancelBtn:hover {
+  background: #e2e8f0;
+  transform: translateY(-2px);
+}
+
+/* ---------- SCHEDULE SECTION ---------- */
+.scheduleSection {
+  margin-top: 2rem;
+  background: #f9fafb;
+  border: 1.2px solid #e6eef8;
+  border-radius: 12px;
+  padding: 1.2rem 1.4rem;
+}
+
+.scheduleHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1.5rem;
+}
+
+.scheduleHeader h2 {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #0f172a;
+}
+
+.addBtn {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: #2563eb;
+  color: #fff;
+  font-weight: 600;
+  padding: 0.65rem 1.1rem;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  box-shadow: 0 2px 6px rgba(37, 99, 235, 0.25);
+}
+
+.addBtn:hover {
+  background: #1d4ed8;
+  transform: translateY(-1px);
+  box-shadow: 0 4px 10px rgba(37, 99, 235, 0.3);
+}
+
+.scheduleList {
+  display: flex;
+  flex-direction: column;
+  gap: 30px; /* ✅ Adds proper vertical space between schedule rows */
+  margin-top: 1.2rem; /* ✅ Adds space below the header */
+  padding: 1.2rem 1.4rem; /* ✅ Adds inner padding for breathing room */
+}
+
+.scheduleRow {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  align-items: center;
+  width: 100%;
+  gap: 12px;
+  background: #ffffff;
+  border: 1px solid #e9f0fb;
+  border-radius: 12px;
+  padding: 0.9rem 1rem;
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.04);
+  transition: all 0.16s ease;
+}
+
+.scheduleRow:hover {
+  border-color: #2563eb;
+  box-shadow: 0 6px 14px rgba(37, 99, 235, 0.12);
+  transform: translateY(-2px);
+}
+
+.scheduleRow select,
+.scheduleRow input {
+  padding: 0.7rem 0.9rem;
+  text-align: center;
+  border-radius: 8px;
+  border: 1px solid #d0dbea;
+  background: #ffffff;
+  color: #0f172a;
+  font-size: 0.95rem;
+  transition: all 0.16s ease;
+}
+
+.scheduleRow select:focus,
+.scheduleRow input:focus {
+  border-color: #2563eb;
+  background: #fff;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15);
+}
+
+.scheduleRow input[type="time"]::-webkit-datetime-edit-text {
+  padding: 0 2px;
+}
+
+.scheduleRow input[type="time"]::-webkit-calendar-picker-indicator {
+  filter: brightness(0.4);
+}
+
+/* ---------- DELETE BUTTON ---------- */
+.deleteUnitBtn {
+  background: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 0.5rem 0.6rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.25s ease;
+  height: 38px;
+}
+
+.deleteUnitBtn:hover {
+  background: #b91c1c;
+  transform: scale(1.08);
+}
+
+/* ---------- EMPTY INFO ---------- */
+.emptyInfo {
+  color: #64748b;
+  font-size: 0.95rem;
+  font-style: italic;
+  text-align: center;
+  padding: 1rem 0;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 1100px) {
+  .container { padding: 1.6rem 1.6rem; }
+  .scheduleRow { gap: 10px; }
+}
+
+@media (max-width: 800px) {
+  .container { padding: 1.2rem; margin: 0.8rem; }
+  .actions { flex-direction: column; align-items: stretch; }
+  .scheduleRow { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+}
+
+@media (max-width: 480px) {
+  .scheduleRow { grid-template-columns: 1fr; gap: 8px; }
+  .scheduleRow select, .scheduleRow input { padding: 0.6rem 0.8rem; font-size: 0.92rem; }
+}

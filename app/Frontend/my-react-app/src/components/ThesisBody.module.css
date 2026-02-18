@@ -1,0 +1,542 @@
+/* ===== CONTAINER ===== */
+.container {
+  max-width: 1150px;
+  margin: 50px auto;
+  padding: 2rem;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+  font-family: "Inter", sans-serif;
+  color: #1e293b;
+  animation: fadeIn 0.5s ease;
+}
+
+.mainHeading {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  color: #1e3a8a;
+  margin-bottom: 2rem;
+}
+
+/* ===== TABS ===== */
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+  flex-wrap: wrap;
+}
+
+.tabButton {
+  padding: 0.6rem 1.4rem;
+  border: 2px solid #2563eb;
+  border-radius: 8px;
+  background: white;
+  color: #2563eb;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.tabButton:hover {
+  background: #2563eb;
+  color: white;
+}
+
+.active {
+  background: #2563eb;
+  color: white;
+}
+
+/* ===== FILTER BAR ===== */
+.filterBar {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.8rem;
+}
+
+.filterBar input,
+.filterBar select {
+  padding: 0.6rem 1rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #f8fafc;
+  color: #1e293b;
+  font-size: 0.95rem;
+  min-width: 180px;
+}
+
+.filterBar input {
+  width: 260px;
+}
+
+/* ===== THESIS CARDS ===== */
+.thesisGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+.thesisCard,
+.myThesisCard {
+  background: #f9fafb;
+  border: 2px solid #e0e7ff;
+  border-radius: 16px;
+  padding: 1.2rem 1.4rem;
+  width: 320px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  position: relative;
+}
+
+.thesisCard:hover,
+.myThesisCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 18px rgba(37, 99, 235, 0.15);
+}
+
+.thesisCard h3,
+.myThesisCard h3 {
+  color: #1e3a8a;
+  margin-bottom: 0.6rem;
+  font-size: 1.1rem;
+}
+
+.desc {
+  font-size: 0.9rem;
+  color: #475569;
+  margin-top: 0.6rem;
+}
+
+/* STATUS COLORS */
+.available {
+  color: #15803d;
+  font-weight: 600;
+}
+.assigned {
+  color: #ca8a04;
+  font-weight: 600;
+}
+.completed {
+  color: #1e40af;
+  font-weight: 600;
+}
+
+/* ===== STUDENT ASSIGN POPUP ===== */
+.assignButton {
+  margin-top: 0.8rem;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  padding: 0.4rem 0.8rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.assignButton:hover {
+  background: #1e3a8a;
+}
+
+.studentPopup {
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  margin-top: 0.4rem;
+  background: #ffffff;
+  border: 2px solid #2563eb;
+  border-radius: 10px;
+  padding: 0.6rem;
+  box-shadow: 0 8px 18px rgba(0, 0, 0, 0.15);
+  z-index: 100;
+}
+
+.studentPopup input {
+  width: 100%;
+  padding: 0.4rem 0.6rem;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  margin-bottom: 0.6rem;
+}
+
+.studentList {
+  max-height: 150px;
+  overflow-y: auto;
+  border-top: 1px solid #e5e7eb;
+  padding-top: 0.5rem;
+}
+
+.studentItem {
+  padding: 0.4rem 0.6rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.studentItem:hover {
+  background: #eff6ff;
+}
+
+/* ===== ADD NEW FORM (improved layout) ===== */
+.addForm {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1rem;
+  margin: 0 auto;
+  margin-top: 1rem;
+  padding: 2rem 2.5rem;
+  background: #f9fafb;
+  border: 2px solid #e0e7ff;
+  border-radius: 16px;
+  max-width: 700px;
+  box-shadow: 0 4px 12px rgba(37, 99, 235, 0.08);
+}
+
+.addForm h3 {
+  color: #1e3a8a;
+  margin-bottom: 1rem;
+  text-align: center;
+  font-size: 1.3rem;
+}
+
+.addForm input,
+.addForm textarea,
+.addForm select {
+  width: 100%;
+  max-width: 650px;
+  padding: 0.75rem 1rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  background: #ffffff;
+  color: #1e293b;
+  transition: border 0.2s ease, box-shadow 0.2s ease;
+  box-sizing: border-box;
+}
+
+.addForm input:focus,
+.addForm textarea:focus,
+.addForm select:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.2);
+  outline: none;
+}
+
+.addForm textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+/* Row groups for related fields */
+.dateRow,
+.langRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  width: 100%;
+  max-width: 650px;
+  gap: 1rem;
+}
+
+.dateRow label,
+.langRow label {
+  font-weight: 600;
+  color: #1e3a8a;
+  min-width: 140px;
+  text-align: right;
+}
+
+.dateRow input,
+.langRow select {
+  flex: 1;
+  max-width: 300px;
+}
+
+.addForm button {
+  margin-top: 1rem;
+  background: #2563eb;
+  color: white;
+  font-weight: 600;
+  border: none;
+  padding: 0.9rem 1.6rem;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.1s ease;
+}
+
+.addForm button:hover {
+  background: #1e40af;
+  transform: translateY(-2px);
+}
+
+/* ====== MODAL OVERLAY ====== */
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(15, 23, 42, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+  animation: fadeIn 0.3s ease;
+}
+
+.modalContainer {
+  background: #ffffff;
+  border-radius: 16px;
+  padding: 2rem;
+  width: 90%;
+  max-width: 500px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+  animation: slideIn 0.3s ease;
+}
+
+.modalContainer h3 {
+  text-align: center;
+  color: #1e3a8a;
+  margin-bottom: 0.5rem;
+}
+
+.modalSubtitle {
+  text-align: center;
+  font-size: 0.95rem;
+  color: #475569;
+  margin-bottom: 1rem;
+}
+
+.modalSearch {
+  width: 100%;
+  padding: 0.6rem 0.8rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  margin-bottom: 1rem;
+  font-size: 0.95rem;
+}
+
+.modalStudentList {
+  max-height: 200px;
+  overflow-y: auto;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  background: #f8fafc;
+  padding: 0.4rem;
+  margin-bottom: 1.2rem;
+}
+
+.modalStudentItem {
+  padding: 0.5rem 0.7rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.modalStudentItem:hover {
+  background: #e0e7ff;
+}
+
+.selectedStudent {
+  background: #2563eb;
+  color: white;
+}
+
+.noResults {
+  text-align: center;
+  padding: 0.6rem;
+  color: #64748b;
+}
+
+.modalActions {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+}
+
+.cancelBtn,
+.confirmBtn {
+  flex: 1;
+  padding: 0.7rem 0;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 0.95rem;
+}
+
+.cancelBtn {
+  background: #f1f5f9;
+  color: #1e293b;
+  border: 1px solid #cbd5e1;
+}
+
+.confirmBtn {
+  background: #2563eb;
+  color: white;
+  border: none;
+}
+
+.cancelBtn:hover {
+  background: #e2e8f0;
+}
+
+.confirmBtn:hover {
+  background: #1e40af;
+}
+
+/* ===== ASSIGNED STUDENTS ===== */
+.assignedStudent {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.5rem;
+  margin: 0.3rem 0;
+  background: #f0f9ff;
+  border-radius: 6px;
+  border: 1px solid #bae6fd;
+}
+
+.assignedStudent span {
+  font-size: 0.9rem;
+  color: #0c4a6e;
+}
+
+.unassignBtn {
+  background: #ef4444;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  padding: 0.2rem 0.5rem;
+  cursor: pointer;
+  font-size: 0.85rem;
+  transition: background 0.2s ease;
+}
+
+.unassignBtn:hover {
+  background: #dc2626;
+}
+
+/* ===== SELECT ROW ===== */
+.selectRow {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  margin: 0.8rem 0;
+}
+
+.selectRow label {
+  min-width: 150px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.selectRow select {
+  flex: 1;
+  padding: 0.6rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background: #f8fafc;
+  font-size: 0.95rem;
+}
+
+/* ===== REQUIRED NOTE ===== */
+.requiredNote {
+  text-align: center;
+  color: #64748b;
+  font-size: 0.85rem;
+  margin-top: 0.5rem;
+  font-style: italic;
+}
+
+/* ===== SAVE BUTTON ===== */
+.saveBtn {
+  width: 100%;
+  padding: 0.9rem;
+  background: #10b981;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.saveBtn:hover:not(:disabled) {
+  background: #059669;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(16, 185, 129, 0.3);
+}
+
+.saveBtn:disabled {
+  background: #94a3b8;
+  cursor: not-allowed;
+}
+
+/* ===== STATUS STYLES ===== */
+.available {
+  color: #10b981;
+  font-weight: 600;
+}
+
+.assigned {
+  color: #3b82f6;
+  font-weight: 600;
+}
+
+.inprogress {
+  color: #f59e0b;
+  font-weight: 600;
+}
+
+.completed {
+  color: #8b5cf6;
+  font-weight: 600;
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+
+/* Mobile adjustments */
+@media (max-width: 768px) {
+  .addForm {
+    padding: 1.5rem;
+  }
+
+  .dateRow,
+  .langRow,
+  .selectRow {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .dateRow label,
+  .langRow label,
+  .selectRow label {
+    text-align: left;
+    min-width: 0;
+  }
+
+  .addForm input,
+  .addForm textarea,
+  .addForm select {
+    max-width: 100%;
+  }
+}

@@ -1,0 +1,14 @@
+FROM node:20-alpine
+
+WORKDIR /app
+
+# Install dependencies
+COPY package*.json ./
+RUN npm ci --silent || npm install --silent
+
+# Copy source
+COPY . .
+
+# Expose Vite dev server port and start dev server on all interfaces
+EXPOSE 5173
+CMD ["sh", "-c", "npm run dev -- --host 0.0.0.0"]

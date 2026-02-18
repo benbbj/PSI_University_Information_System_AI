@@ -1,0 +1,314 @@
+/* Page wrapper on dark background stays as you had it */
+.container {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: "Segoe UI", sans-serif;
+  color: #1e1e1e;
+}
+
+/* NEW: unified white panel for heading + tabs + content */
+.panel {
+  background: #ffffff;
+  border-radius: 18px;
+  padding: 22px;
+  box-shadow: 0 6px 24px rgba(0,0,0,0.25);
+}
+/* Make text sizing fluid so the whole panel scales with viewport/text-size changes */
+.panel {
+  font-size: clamp(14px, 1.2vw, 16px);
+}
+
+/* Match Grades heading style */
+.panel h2 {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0 0 8px 0;
+  color: #1e3a8a;
+}
+
+.subtitle {
+  text-align: center;
+  color: #475569;
+  margin: 0 0 18px 0;
+  font-size: 0.98rem;
+}
+
+/* Tabs */
+.tabBar {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.tab {
+  padding: 10px 16px;
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+  background-color: #f6f6f6;
+  cursor: pointer;
+  font-weight: 600;
+  color: #1e1e1e;
+  transition: background-color 0.15s ease, transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.tab:hover {
+  background-color: #eef2ff;
+  transform: translateY(-1px);
+}
+
+.activeTab {
+  background-color: #1d4ed8;
+  color: #ffffff;
+  border-color: #1d4ed8;
+  box-shadow: 0 4px 12px rgba(29,78,216,0.35);
+}
+
+/* Content region (kept simple) */
+.tabContent {
+  margin-top: 8px;
+}
+
+/* The rest of your original styles unchanged */
+.card {
+  background-color: #fefefe;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+  padding: 25px;
+  transition: 0.3s;
+  color: #1e1e1e;
+}
+
+.card h2 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.studyTable {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.studyTable th,
+.studyTable td {
+  text-align: left;
+  padding: 10px 12px;
+  border-bottom: 1px solid #e0e0e0;
+  color: #1e1e1e;
+}
+
+.confirmed {
+  color: #2e7d32;
+  font-weight: 600;
+}
+
+.pending {
+  color: #e65100;
+  font-weight: 600;
+}
+
+.buttonSmall {
+  background-color: #0078d4;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background-color 0.2s;
+}
+
+.buttonSmall:hover {
+  background-color: #005fa3;
+}
+
+.button {
+  background-color: #0078d4;
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background-color 0.2s;
+  margin-top: 15px;
+}
+
+.button:hover {
+  background-color: #005fa3;
+}
+
+
+.compactSelects {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+  justify-content: flex-end; /* align selects to the right for better layout */
+  flex-wrap: wrap;
+}
+
+/* Make each select container share available space and stay equal width when possible */
+.field {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex: 1 1 260px; /* grow/shrink but start at 260px */
+  min-width: 180px;
+}
+
+.field label {
+  font-weight: 500;
+  color: #1e1e1e;
+}
+
+.field select {
+  padding: 8px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  background-color: #fff;
+  color: #1e1e1e;
+  width: 100%; /* fill the container so selects align */
+  box-shadow: 0 2px 6px rgba(16,24,40,0.06);
+  font-size: inherit;
+  line-height: 1.2;
+}
+
+/* Specific selector used in StudyTab */
+.periodSelector {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 16px;
+}
+
+.periodSelector label {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: #111827;
+}
+
+.periodSelector select {
+  padding: 8px 12px;
+  border-radius: 8px;
+  border: 1px solid #cbd5e1;
+  background: #fff;
+  width: 320px;
+  max-width: 40vw;
+  font-size: inherit;
+  line-height: 1.2;
+  position: relative;
+  z-index: 10; /* ensure dropdown isn't clipped by surrounding panels */
+}
+
+/* Utility: force all selects in this module to visually match */
+.panel select,
+.card select {
+  box-sizing: border-box;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+.courseList {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.badge {
+  display: inline-block;
+  font-size: 12px;
+  padding: 4px 8px;
+  border-radius: 999px;
+  margin-left: 8px;
+  font-weight: 600;
+}
+
+.badgeActive {
+  background: #16a34a; /* green */
+  color: #ffffff;
+}
+
+.badgeInactive {
+  background: #e2e8f0; /* light gray */
+  color: #0f172a;
+}
+
+.courseRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 10px 15px;
+  background-color: #fafafa;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.courseRow:hover {
+  background-color: #f0f8ff;
+  transform: scale(1.01);
+}
+
+.courseInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.courseName {
+  font-size: 16px;
+  font-weight: 600;
+  color: #222;
+}
+
+.credits {
+  font-size: 14px;
+  color: #555;
+}
+
+.addBtn {
+  background-color: #2e7d32;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.addBtn:hover {
+  background-color: #1b5e20;
+}
+
+.removeBtn {
+  background-color: #c62828;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+.removeBtn:hover {
+  background-color: #8e0000;
+}
+
+.buttonDisabled {
+  opacity: 0.55;
+  cursor: not-allowed !important;
+  box-shadow: none !important;
+  pointer-events: none;
+}
+
+.success {
+  color: #2e7d32;
+  margin-top: 10px;
+  font-weight: 500;
+}

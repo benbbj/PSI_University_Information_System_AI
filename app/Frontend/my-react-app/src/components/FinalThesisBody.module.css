@@ -1,0 +1,270 @@
+/* Container */
+.container {
+  margin: 2rem auto 3rem auto;
+  padding: 2rem;
+  max-width: 1200px;
+  background-color: #fefefe;
+  border-radius: 1.5rem;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  font-family: 'Segoe UI', sans-serif;
+  color: #222;
+}
+
+/* --- Unified heading style --- */
+.title {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  color: #1e3a8a;
+  padding: 20px 30px;
+}
+
+/* Tabs */
+.tabs {
+  display: flex;
+  justify-content: center;
+  gap: 1rem;
+  margin-bottom: 2rem;
+}
+
+.tab {
+  padding: 0.7rem 1.5rem;
+  border-radius: 1rem;
+  border: none;
+  background-color: #e0e0e0;
+  cursor: pointer;
+  transition: background 0.3s, color 0.3s;
+  color: #222;
+}
+
+.tab:hover {
+  background-color: #d0d0d0;
+}
+
+.activeTab {
+  background-color: #1a73e8;
+  color: white;
+}
+
+/* Filters */
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.filters input,
+.filters select {
+  padding: 0.6rem 1rem;
+  border-radius: 0.8rem;
+  border: 1px solid #ccc;
+  font-size: 0.95rem;
+  flex: 1;
+  min-width: 150px;
+  color: #222;
+}
+
+/* Tab content animation */
+.tabContent {
+  animation: fadeInUp 0.4s ease forwards;
+}
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Themes grid */
+.themesGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+/* Individual theme card */
+.themeCard {
+  background-color: #fff;
+  border: 3px solid #1a73e8;
+  border-radius: 1rem;
+  padding: 1.5rem;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+  color: #222;
+}
+
+.themeCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  border-color: #0c59c1;
+}
+
+.themeTitle {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+  color: #0b3d91;
+  font-weight: bold;
+}
+
+.themeDesc {
+  font-size: 0.95rem;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.themeTeacher,
+.themeFaculty,
+.themeField,
+.themeCredits,
+.themeRequirements {
+  font-size: 0.9rem;
+  margin-bottom: 0.3rem;
+  color: #222;
+}
+
+/* Apply button */
+.applyBtn {
+  margin-top: 0.7rem;
+  padding: 0.5rem 1rem;
+  border: none;
+  border-radius: 0.5rem;
+  background-color: #1a73e8;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s;
+  font-weight: bold;
+}
+
+.applyBtn:hover {
+  background-color: #0c59c1;
+}
+
+/* ========================== */
+/*       MY THESIS BODY       */
+/* ========================== */
+
+.myThesisCard {
+  background: linear-gradient(180deg, #ffffff 0%, #f9f9f9 100%);
+  border-radius: 1.2rem;
+  border: 3px solid #34a853;
+  padding: 2rem;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  color: #222;
+  line-height: 1.6;
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.myThesisCard:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 28px rgba(0, 0, 0, 0.12);
+}
+
+/* Header inside "Moja téma" */
+.myThesisHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  margin-bottom: 1rem;
+}
+
+.myThesisCard h3 {
+  font-weight: 700;
+  font-size: 1.6rem;
+  color: #0b3d91;
+  margin-bottom: 0.4rem;
+}
+
+.myThesisSubtitle {
+  font-size: 1rem;
+  font-style: italic;
+  color: #555;
+  margin-bottom: 1.2rem;
+}
+
+/* Info sections */
+.infoSection {
+  margin-top: 1.2rem;
+  padding: 1rem 1.2rem;
+  background-color: #f1f8f4;
+  border-left: 4px solid #34a853;
+  border-radius: 0.6rem;
+}
+
+.infoSection h4 {
+  color: #1a73e8;
+  font-weight: 600;
+  font-size: 1.05rem;
+  margin-bottom: 0.5rem;
+}
+
+/* Info rows */
+.infoItem {
+  margin-bottom: 0.4rem;
+}
+
+.infoItem strong {
+  display: inline-block;
+  width: 180px;
+  color: #333;
+}
+
+/* Abstract block */
+.abstractBlock {
+  margin-top: 1.2rem;
+  background-color: #eef3fc;
+  border-left: 4px solid #1a73e8;
+  border-radius: 0.6rem;
+  padding: 1rem 1.2rem;
+}
+
+.abstractBlock h4 {
+  color: #1a73e8;
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.abstractBlock p {
+  color: #333;
+  font-size: 0.95rem;
+}
+
+/* Link styling */
+.myThesisCard a {
+  color: #1a73e8;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.myThesisCard a:hover {
+  text-decoration: underline;
+}
+
+/* Status badge */
+.statusBadge {
+  padding: 0.3rem 0.6rem;
+  border-radius: 0.5rem;
+  color: white;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+.Assigned {
+  background-color: #fbbc05;
+}
+
+.InProgress {
+  background-color: #34a853;
+}
+
+.Completed {
+  background-color: #1a73e8;
+}

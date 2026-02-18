@@ -1,0 +1,175 @@
+.container {
+  padding: 2rem;
+  margin: 40px auto 50px;
+  max-width: 900px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.heading {
+  text-align: center;
+  color: #222;
+  margin-bottom: 1.5rem;
+  font-size: 1.8rem;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1.2rem;
+}
+
+.formGroup {
+  display: flex;
+  flex-direction: column;
+}
+
+.formGroup label {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 0.4rem;
+}
+
+.formGroup input,
+.formGroup select {
+  padding: 0.7rem;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  transition: all 0.2s ease-in-out;
+}
+
+.formGroup input:focus,
+.formGroup select:focus {
+  border-color: #0077ff;
+  outline: none;
+  box-shadow: 0 0 0 3px rgba(0, 119, 255, 0.2);
+}
+
+.subjectsSection {
+  background: #f9fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 1rem;
+  margin-top: 1rem;
+}
+
+.subjectsSection h2 {
+  color: #222;
+  margin-bottom: 0.8rem;
+}
+
+.subjectList {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 0.5rem;
+}
+
+.subjectItem {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  background: white;
+  border: 1px solid #d0d7de;
+  padding: 0.4rem 0.6rem;
+  border-radius: 8px;
+  transition: all 0.2s;
+}
+
+.subjectItem:hover {
+  background: #eef6ff;
+  border-color: #0077ff;
+}
+
+.submitButton {
+  margin-top: 1rem;
+  padding: 0.9rem;
+  background: #0077ff;
+  color: white;
+  font-weight: 600;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.submitButton:hover {
+  background: #005fd1;
+  transform: translateY(-2px);
+}
+
+.subjectsSection {
+  background: #f9fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  padding: 1rem;
+  margin-top: 1.5rem;
+}
+
+.subjectsSection h2 {
+  margin-bottom: 1rem;
+  color: #222;
+}
+
+.subjectFilters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.6rem;
+  margin-bottom: 0.8rem;
+}
+
+.subjectFilters input,
+.subjectFilters select {
+  padding: 0.6rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  transition: all 0.2s;
+}
+
+.subjectFilters input:focus,
+.subjectFilters select:focus {
+  border-color: #0077ff;
+  box-shadow: 0 0 0 3px rgba(0, 119, 255, 0.15);
+}
+
+.subjectTableWrapper {
+  max-height: 300px;
+  overflow-y: auto;
+  border-radius: 8px;
+  border: 1px solid #e5e7eb;
+}
+
+.subjectTable {
+  width: 100%;
+  border-collapse: collapse;
+  background: white;
+}
+
+.subjectTable th,
+.subjectTable td {
+  padding: 0.7rem;
+  text-align: left;
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.subjectTable th {
+  background: #f0f4f8;
+  font-weight: 600;
+}
+
+.subjectTable tr:hover {
+  background: #eef6ff;
+  transition: background 0.2s ease-in-out;
+}

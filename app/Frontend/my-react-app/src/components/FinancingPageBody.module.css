@@ -1,0 +1,214 @@
+/* === Main Container === */
+.container {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 2rem;
+  font-family: "Inter", sans-serif;
+  background: #ffffff; /* white main background */
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  color: #1e3a8a;
+  animation: fadeIn 0.6s ease forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* === Titles === */
+h1 {
+  text-align: center;
+  font-size: 2.2rem;
+  font-weight: 700;
+  color: #1e3a8a;
+  margin-bottom: 2rem;
+}
+
+.container h2 {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  color: #1e3a8a;
+}
+
+/* === Card Sections === */
+.cardSection {
+  background: #f9fafb;
+  border-radius: 16px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.1);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.cardSection:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.15);
+}
+
+/* === Payment Info === */
+.paymentInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  margin-bottom: 1rem;
+  font-size: 1rem;
+}
+
+.instructions {
+  background-color: #e0ecff;
+  border-left: 4px solid #2563eb;
+  padding: 12px 16px;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  color: #0f172a;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.05);
+}
+
+/* === Invoices === */
+.invoiceList {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.invoiceCard {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background-color: #ffffff;
+  border-left: 5px solid #2563eb;
+  border-radius: 14px;
+  padding: 1.5rem;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+  transition: transform 0.25s ease;
+}
+
+.invoiceCard:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.invoiceDetails h3 {
+  color: #1e3a8a;
+  font-weight: 700;
+  margin-bottom: 0.4rem;
+}
+
+.invoiceDetails p {
+  color: #1e293b;
+  font-size: 0.95rem;
+  margin: 0.25rem 0;
+}
+
+/* === QR Codes === */
+.qrWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.6rem;
+}
+
+.qrWrapper img {
+  width: 90px;
+  height: 90px;
+  border-radius: 10px;
+  border: 2px solid #2563eb;
+  cursor: pointer;
+  transition: transform 0.3s ease;
+}
+
+.qrWrapper img:hover {
+  transform: scale(1.1);
+}
+
+.payButton {
+  background-color: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 8px;
+  padding: 0.5rem 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.3s;
+  font-size: 0.9rem;
+}
+
+.payButton:hover {
+  background-color: #1d4ed8;
+}
+
+/* === Status Badges === */
+.paid, .pending, .overdue {
+  font-weight: 600;
+  font-size: 0.9rem;
+  padding: 0.25rem 0.6rem;
+  border-radius: 6px;
+}
+
+.paid {
+  color: #15803d;
+  background: #22c55e33;
+}
+
+.pending {
+  color: #92400e;
+  background: #fde04733;
+}
+
+.overdue {
+  color: #b91c1c;
+  background: #ef444433;
+}
+
+/* === QR Modal === */
+.qrModalOverlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 2000;
+  animation: fadeIn 0.3s ease;
+}
+
+.qrModal {
+  background: #fff;
+  padding: 1rem;
+  border-radius: 12px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+.qrModal img {
+  width: 280px;
+  height: 280px;
+  border-radius: 10px;
+  border: 3px solid #2563eb;
+}
+
+/* === Responsive === */
+@media (max-width: 768px) {
+  .invoiceCard {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .qrWrapper {
+    margin-top: 1rem;
+    width: 100%;
+    align-items: flex-start;
+  }
+
+  .qrWrapper img {
+    width: 80px;
+    height: 80px;
+  }
+
+  .qrModal img {
+    width: 220px;
+    height: 220px;
+  }
+}

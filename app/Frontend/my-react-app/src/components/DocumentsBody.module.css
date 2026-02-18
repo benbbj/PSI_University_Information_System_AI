@@ -1,0 +1,101 @@
+.container {
+  margin: 2rem auto 3rem auto; /* space from header and bottom */
+  padding: 2rem;
+  max-width: 1200px;
+  background-color: #ffffff; /* container background */
+  border-radius: 1.5rem; /* curved borders */
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+  color: #333;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.title {
+  font-size: 2rem;
+  text-align: center;
+  margin-bottom: 0.5rem;
+}
+
+.subtitle {
+  text-align: center;
+  margin-bottom: 2rem;
+  color: #555;
+}
+
+.docsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.5rem;
+}
+
+.docCard {
+  background: #fdfdfd; /* slightly off-white */
+  padding: 1.5rem;
+  border-radius: 1rem;
+  border: 3px solid #1a73e8; /* colored visible border */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s, box-shadow 0.3s, border-color 0.3s;
+  opacity: 0;
+  transform: translateY(20px);
+  animation: fadeInUp 0.5s forwards;
+}
+
+.docCard:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+  border-color: #0c59c1; /* darker on hover */
+}
+
+@keyframes fadeInUp {
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.docName {
+  font-size: 1.2rem;
+  margin-bottom: 0.5rem;
+  color: #1a73e8;
+}
+
+.docDesc {
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+  color: #666;
+}
+
+.actions {
+  display: flex;
+  gap: 0.5rem;
+}
+
+.downloadBtn, .printBtn {
+  flex: 1;
+  padding: 0.5rem 1rem;
+  font-size: 0.9rem;
+  border-radius: 0.5rem;
+  border: none;
+  cursor: pointer;
+  transition: background 0.3s, color 0.3s;
+  text-align: center;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.downloadBtn {
+  background-color: #1a73e8;
+  color: white;
+}
+
+.downloadBtn:hover {
+  background-color: #0c59c1;
+}
+
+.printBtn {
+  background-color: #e0e0e0;
+  color: #333;
+}
+
+.printBtn:hover {
+  background-color: #cfcfcf;
+}

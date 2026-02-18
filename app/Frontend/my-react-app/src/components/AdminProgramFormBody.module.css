@@ -1,0 +1,201 @@
+.container {
+  background: #f8fafc;
+  padding: 3rem 2.5rem;
+  border-radius: 20px;
+  max-width: 980px;
+  margin: 3rem auto;
+  box-shadow: 0 8px 30px rgba(15, 23, 42, 0.08);
+  color: #1e293b;
+  font-family: "Inter", sans-serif;
+}
+
+.heading {
+  font-size: 2.3rem;
+  font-weight: 800;
+  text-align: center;
+  color: #0f172a;
+  margin-bottom: 2.5rem;
+}
+
+/* === FORM GRID === */
+.formGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(420px, 1fr));
+  gap: 1.5rem 2rem;
+  justify-content: center;
+}
+
+.form label {
+  display: block;
+  font-weight: 600;
+  color: #0f172a;
+  margin-bottom: 0.4rem;
+}
+
+.form input,
+.form select,
+textarea {
+  width: 100%;
+  padding: 0.75rem 1rem;
+  border-radius: 10px;
+  border: 1.8px solid #cbd5e1;
+  background: #ffffff;
+  color: #1e293b;
+  font-size: 1rem;
+  box-sizing: border-box;
+  transition: all 0.2s ease;
+}
+
+.form input:focus,
+.form select:focus,
+textarea:focus {
+  border-color: #2563eb;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.15);
+  background: #ffffff;
+}
+
+/* === TEXTAREA === */
+textarea {
+  resize: vertical;
+  margin-top: 1rem;
+}
+
+/* === YEARS === */
+.yearCard {
+  background: #ffffff;
+  border: 1.5px solid #dbeafe;
+  border-radius: 14px;
+  padding: 1.5rem;
+  margin-bottom: 1.5rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.04);
+}
+
+.semester {
+  border: 1px solid #e2e8f0;
+  background: #f9fafb;
+  border-radius: 10px;
+  padding: 1rem;
+  margin-top: 0.8rem;
+}
+
+.semester h4 {
+  color: #0f172a;
+  font-size: 1.05rem;
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+/* === SUBJECTS === */
+.subjectList {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 0.6rem 0;
+}
+
+.subjectList li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #ffffff;
+  border-radius: 8px;
+  padding: 0.6rem 0.9rem;
+  border: 1px solid #e2e8f0;
+  margin-bottom: 0.4rem;
+  color: #1e293b;
+  transition: background 0.2s;
+}
+
+.subjectList li:hover {
+  background: #eff6ff;
+  border-color: #2563eb;
+}
+
+/* === BUTTONS === */
+.addSubjectBtn,
+.addYearBtn,
+.saveBtn,
+.selectStudentsBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  font-weight: 600;
+  font-size: 1rem;
+  border: none;
+  cursor: pointer;
+  border-radius: 10px;
+  transition: all 0.25s ease;
+  padding: 0.75rem 1.3rem;
+}
+
+.addSubjectBtn {
+  background: #10b981;
+  color: white;
+}
+.addSubjectBtn:hover {
+  background: #059669;
+}
+
+.addYearBtn {
+  background: #2563eb;
+  color: white;
+}
+.addYearBtn:hover {
+  background: #1e40af;
+}
+
+.saveBtn {
+  background: #f97316;
+  color: #fff;
+  width: 100%;
+  max-width: 280px;
+  margin: 2rem auto 0;
+  display: flex;
+  justify-content: center;
+}
+.saveBtn:hover {
+  background: #ea580c;
+}
+
+.selectStudentsBtn {
+  background: #0ea5e9;
+  color: #fff;
+}
+.selectStudentsBtn:hover {
+  background: #0284c7;
+}
+
+/* === STUDENTS SECTION === */
+.students {
+  background: #ffffff;
+  border: 1px solid #e5e7eb;
+  border-radius: 12px;
+  padding: 1.5rem;
+  margin-top: 2rem;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.04);
+}
+
+.students h3 {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #0f172a;
+  margin-bottom: 0.8rem;
+}
+
+/* === RESPONSIVE === */
+@media (max-width: 700px) {
+  .container {
+    padding: 1.5rem;
+  }
+
+  .formGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .saveBtn {
+    width: 100%;
+  }
+}

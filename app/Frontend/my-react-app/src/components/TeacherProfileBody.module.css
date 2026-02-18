@@ -1,0 +1,193 @@
+.container {
+  margin: 60px auto;
+  background: #ffffff;
+  border-radius: 24px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.15);
+  padding: 3rem;
+  font-family: "Inter", sans-serif;
+  color: #0b1f3a;
+  max-width: 800px;
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  animation: fadeIn 0.6s ease;
+}
+
+/* Title */
+.heading {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0 0 8px 0;
+  color: #1e3a8a;
+}
+
+/* Header with avatar */
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1.8rem;
+  margin-bottom: 2rem;
+}
+
+.avatar {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  background: #1e3a8a;
+  color: #ffffff;
+  font-size: 1.8rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 10px rgba(30, 58, 138, 0.3);
+}
+
+.name {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #0b1f3a;
+  margin: 0;
+}
+
+.position {
+  font-size: 1rem;
+  color: #1e3a8a;
+  margin: 0;
+  font-weight: 500;
+}
+
+/* Information rows */
+.infoRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  flex-wrap: wrap;
+  width: 100%;
+  margin-bottom: 1rem;
+  border-bottom: 1px solid #e5e7eb;
+  padding-bottom: 0.7rem;
+}
+
+.label {
+  font-weight: 600;
+  color: #1e3a8a;
+  flex: 1 0 40%;
+}
+
+.value {
+  flex: 1 0 55%;
+  color: #0b1f3a;
+  font-size: 0.95rem;
+  word-break: break-word;
+}
+
+.input {
+  border: 1.5px solid #1e40af;
+  border-radius: 10px;
+  padding: 0.45rem 0.7rem;
+  font-size: 1rem;
+  color: #0b1f3a;
+  background: #f9fafc;
+  width: 60%;
+  transition: all 0.25s ease;
+}
+
+.input:focus {
+  outline: none;
+  box-shadow: 0 0 8px rgba(30, 64, 175, 0.3);
+}
+
+/* Courses */
+.courseList {
+  margin: 0;
+  padding-left: 1.2rem;
+  color: #0b1f3a;
+}
+
+.courseList li {
+  list-style: disc;
+  margin-bottom: 0.3rem;
+}
+
+/* Buttons */
+.actions {
+  display: flex;
+  justify-content: center;
+  margin-top: 1.8rem;
+  width: 100%;
+}
+
+.editBtn,
+.saveBtn {
+  background: #1e3a8a;
+  color: white;
+  border: none;
+  border-radius: 12px;
+  padding: 0.8rem 2rem;
+  font-size: 1.05rem;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.editBtn:hover,
+.saveBtn:hover {
+  background: #153e75;
+  transform: scale(1.05);
+  box-shadow: 0 4px 15px rgba(30, 58, 138, 0.3);
+}
+
+.successMsg {
+  text-align: center;
+  color: #2e7d32;
+  font-weight: 600;
+  margin-top: 1rem;
+  animation: fadeUp 0.4s ease;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .container {
+    padding: 2rem 1.5rem;
+  }
+
+  .infoRow {
+    flex-direction: column;
+  }
+
+  .input {
+    width: 100%;
+  }
+
+  .avatar {
+    width: 70px;
+    height: 70px;
+    font-size: 1.4rem;
+  }
+}

@@ -1,0 +1,132 @@
+.container {
+  max-width: 1100px;
+  margin: 40px auto;
+  padding: 2rem;
+  font-family: "Inter", sans-serif;
+  background: #ffffff;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+  color: #1e3a8a;
+  animation: fadeIn 0.6s ease forwards;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(10px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+h2 {
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  color: #1e3a8a;
+}
+
+/* --- Filters --- */
+.filters {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 1.5rem;
+}
+
+.field {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 500;
+}
+
+select {
+  padding: 6px 10px;
+  border-radius: 6px;
+  border: 1px solid #94a3b8;
+  font-size: 1rem;
+  color: #1e3a8a;
+}
+
+/* --- Table --- */
+.gradeTable {
+  width: 100%;
+  border-collapse: collapse;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #f9fafb;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  margin-bottom: 2rem;
+}
+
+.gradeTable th,
+.gradeTable td {
+  padding: 0.8rem;
+  text-align: center;
+  border-bottom: 1px solid #dbeafe;
+}
+
+.gradeTable th {
+  background-color: #1e40af;
+  color: white;
+  font-weight: 600;
+}
+
+.gradeTable tr:nth-child(even) td {
+  background: #f1f5f9;
+}
+
+.gradeTable tr:hover td {
+  background: #e0e7ff;
+}
+
+/* --- GPA Cards --- */
+.stats {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.statBox {
+  background: #f3f4f6;
+  border-radius: 14px;
+  border: 2px solid #3b82f6;
+  padding: 1.2rem 1.5rem;
+  min-width: 200px;
+  text-align: center;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.statBox:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.2);
+}
+
+.statBox h4 {
+  margin-bottom: 0.6rem;
+  color: #1e3a8a;
+}
+
+.statBox p {
+  font-size: 1.4rem;
+  font-weight: 600;
+  color: #2563eb;
+}
+
+.highlight {
+  color: #1e40af;
+  text-shadow: 0 0 6px rgba(37, 99, 235, 0.3);
+}
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+  .filters {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .statBox {
+    width: 90%;
+  }
+}

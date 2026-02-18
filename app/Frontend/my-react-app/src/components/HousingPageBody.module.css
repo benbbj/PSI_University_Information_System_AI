@@ -1,0 +1,303 @@
+.pageContainer {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 24px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #1e293b;
+  animation: fadeUp 0.8s ease-out;
+}
+
+/* Remove separate title card - title will live inside the central card */
+.pageContainer h1 {
+  margin: 0; /* reset - heading styled inside cardHeader */
+}
+
+.cardHeader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+}
+
+.cardHeader h1 {
+  font-size: 1.8rem;
+  font-weight: 700;
+  color: #1e3a8a;
+  margin: 0;
+}
+
+.tabRow {
+  display: flex;
+  gap: 8px;
+}
+
+.cardInner {
+  width: 100%;
+  max-width: 820px;
+  margin: 0 auto;
+  display: block;
+}
+
+.subSection {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 14px;
+  margin-top: 12px;
+  border: 1px solid rgba(30,58,138,0.06);
+}
+
+.subSectionHeader {
+  font-size: 1.02rem;
+  color: #1e40af;
+  margin: 0 0 8px 0;
+  font-weight: 700;
+}
+
+.tableWrap {
+  overflow: auto;
+  margin: 6px 0 0 0;
+}
+
+.tableWrap table {
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+}
+
+/* Card Sections */
+.cardSection {
+  background: linear-gradient(180deg, #ffffff 0%, #f3f6fd 100%);
+  border-radius: 16px;
+  padding: 24px 28px;
+  margin-bottom: 24px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.08);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.tabButton {
+  background: transparent;
+  border: 1px solid var(--muted, #ddd);
+  padding: 6px 10px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.tabButton[aria-pressed="true"] {
+  background: var(--accent, #2b7a78);
+  color: white;
+  border-color: var(--accent, #2b7a78);
+}
+
+.cardSection:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.15);
+}
+
+.cardSection h2 {
+  font-size: 1.3rem;
+  color: #1e40af;
+  border-bottom: 3px solid #2563eb;
+  padding-bottom: 4px;
+  margin-bottom: 1rem;
+}
+
+/* Variable Symbol */
+.symbolValue {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #111827;
+  background-color: #e0ecff;
+  display: inline-block;
+  padding: 8px 12px;
+  border-radius: 8px;
+}
+
+/* Table */
+.table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 0.5rem;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.applicationsTable {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.applicationsTable th,
+.applicationsTable td {
+  padding: 8px 10px;
+  border-bottom: 1px solid var(--muted, #eee);
+  text-align: left;
+}
+
+.accepted {
+  color: #116530;
+  font-weight: 600;
+}
+
+.pending {
+  color: #b07a00;
+  font-weight: 600;
+}
+
+.rejected {
+  color: #8b0000;
+  font-weight: 600;
+}
+
+.table th,
+.table td {
+  text-align: left;
+  padding: 10px 12px;
+  font-size: 0.95rem;
+}
+
+.table th {
+  background-color: #1e3a8a;
+  color: #fff;
+}
+
+.table tr:nth-child(even) {
+  background-color: #f1f5f9;
+}
+
+.table tr:hover {
+  background-color: #e0ecff;
+}
+
+/* Status styles */
+.accepted,
+.pending,
+.rejected,
+.ongoing,
+.ended {
+  padding: 0.25rem 0.6rem;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 0.85rem;
+}
+
+.accepted,
+.ongoing {
+  background-color: #22c55e33;
+  color: #15803d;
+}
+
+.pending {
+  background-color: #fde04733;
+  color: #92400e;
+}
+
+.rejected,
+.ended {
+  background-color: #ef444433;
+  color: #b91c1c;
+}
+
+/* Application Box */
+.applicationBox {
+  background-color: #f8fafc;
+  border-left: 4px solid #2563eb;
+  padding: 16px;
+  border-radius: 10px;
+  font-size: 0.95rem;
+}
+
+.applicationBox p {
+  margin-bottom: 6px;
+}
+
+/* Form */
+.form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.form label {
+  font-weight: 600;
+  color: #1e293b;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.form select,
+.form input {
+  padding: 0.6rem 0.8rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 0.95rem;
+}
+
+.form button {
+  background-color: #2563eb;
+  color: white;
+  font-weight: 600;
+  border: none;
+  border-radius: 8px;
+  padding: 0.6rem 1rem;
+  cursor: pointer;
+  transition: background 0.3s;
+  margin-top: 0.5rem;
+  align-self: flex-start;
+}
+
+.form button:hover {
+  background-color: #1d4ed8;
+}
+
+/* Tabs */
+.tabButton {
+  background: #ffffff;
+  border: 1px solid #e6eefc;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+  color: #1e293b;
+}
+.tabButton[aria-pressed="true"] {
+  background: linear-gradient(90deg,#e6f0ff,#ffffff);
+  border-color: #2563eb;
+  color: #1e40af;
+  box-shadow: 0 6px 18px rgba(37,99,235,0.12);
+}
+.tabPanel { padding: 8px 0; }
+
+/* Animation */
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .pageContainer {
+    padding: 16px;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+
+  .cardSection {
+    padding: 20px;
+  }
+
+  .table th,
+  .table td {
+    font-size: 0.85rem;
+    padding: 8px;
+  }
+}
